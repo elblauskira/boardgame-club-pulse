@@ -1,0 +1,26 @@
+{
+  "name": "boardgame-club-pulse",
+  "version": "1.0.0",
+  "description": "Meeple & Dice Board Game Club - Frontend-Backend Async Communication App (Lab 07)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test test/starter.test.js"
+  },
+  "keywords": [
+    "express",
+    "javascript",
+    "frontend-backend",
+    "boardgame-club",
+    "async"
+  ],
+  "author": "Student",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

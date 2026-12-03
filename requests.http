@@ -1,0 +1,37 @@
+### 1. Health Check
+GET http://localhost:3000/api/health
+
+### 2. Get Live Club Pulse (Task 2 - Polling Endpoint)
+GET http://localhost:3000/api/live/pulse
+
+### 3. Get Current Sessions & Registrations
+GET http://localhost:3000/api/registrations
+
+### 4. Create Valid Table Reservation (Task 1 - Valid Request)
+POST http://localhost:3000/api/registrations
+Content-Type: application/json
+
+{
+  "fullName": "Mateusz Kowalski",
+  "email": "mateusz@boardgames.pl",
+  "memberCode": "CLUB-2026",
+  "sessionId": "dnd-ravenloft",
+  "seatsCount": 2,
+  "experienceLevel": "intermediate",
+  "notes": "Playing a dwarven cleric",
+  "agreedToRules": true
+}
+
+### 5. Create Invalid Reservation (Task 1 - Backend RegExp & Validation Test)
+POST http://localhost:3000/api/registrations
+Content-Type: application/json
+
+{
+  "fullName": "X",
+  "email": "wrong-email",
+  "memberCode": "BADCODE",
+  "sessionId": "unknown-session",
+  "seatsCount": 10,
+  "experienceLevel": "novice",
+  "agreedToRules": false
+}
